@@ -32,7 +32,7 @@ const p = entry.data;
           <div class="label-final">{p.label}</div>
           {p.tags?.length && <div class="label-final tag-line">{p.tags.join(' • ')}</div>}
         </div>
-        <div class="h6-regular">{p.tagline}</div>
+        <h1 class="h6-regular">{p.tagline}</h1>
         {!p.tags?.length && <div class="label-final" set:html={p.services} />}
         {p.externalLink && (
           <div class="label-final">

@@ -134,6 +134,15 @@ const absoluteOgImage = new URL(ogImage, Astro.site);
       .word {
         white-space: nowrap;
       }
+      /* Hero and case study titles were divs: no heading margin. Section
+         titles were h1s: as h2s they keep the h1 margin they had. */
+      .hero-grid h1.h5-regular,
+      .project-content h1.h6-regular {
+        margin: 0;
+      }
+      h2:where(.h6-regular) {
+        margin: 0.67em 0;
+      }
 
       /* Scroll-into-view fade/blur reveal, replaces Webflow's IX2
          "SCROLL_INTO_VIEW -> FADE_EFFECT" interaction. See /js/site.js */
@@ -157,7 +166,7 @@ const absoluteOgImage = new URL(ogImage, Astro.site);
     <div class="div-block-21">
       <div class="bottomnav">
         <a href="/" class="link-block-7 w-inline-block" aria-current={isHome ? 'page' : undefined}>
-          <div class="navbar-label">Azzum Naeem</div>
+          <div class="navbar-label">azzum.studio</div>
         </a>
       </div>
     </div>

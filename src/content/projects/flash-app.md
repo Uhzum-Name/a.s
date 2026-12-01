@@ -1,6 +1,6 @@
 ---
 pageTitle: "Fläsh: AR Product Design | Azzum Naeem"
-metaDescription: "An AR experience for Fläsh that helped dental clinics boost whitening bookings and social engagement, built on responsive UX and a scalable design system."
+metaDescription: "A browser-based AR app for Fläsh across mobile, tablet and trade-show kiosks in 36+ languages, whose design system became the base for a company-wide rebrand."
 label: "Fläsh"
 tagline: "Designing a Multi-Touchpoint AR Experience for a Global Dental Brand"
 services: |
