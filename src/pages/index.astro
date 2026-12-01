@@ -17,6 +17,29 @@ const inlineIcon = (raw: string, mode: string) =>
     /<svg[^>]*>/,
     `<svg class="capabilities-icon" data-dot-icon="${mode}" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">`
   );
+// "Teams I've worked with" under About: names only, shown in columns,
+// best-known brands first.
+// Sources: Oz's resumes and LinkedIn experience, plus clients he named.
+const teams = [
+  'Bank of America',
+  'Sony',
+  'Nespresso',
+  'ADT',
+  'GardaWorld',
+  'Bizee',
+  'Orion Wealthtech',
+  '50,000feet',
+  '20nine',
+  'nmbl',
+  'Coverd',
+  'Fläsh',
+  'Teneo Studios',
+  'Bunsen Studio',
+  'LulaFit',
+  'Jupiter and the Giraffe',
+  'Bear in the Hall',
+];
+
 const capabilityIcons = {
   wire: inlineIcon(card1Raw, 'wire'),
   settle: inlineIcon(card2Raw, 'settle'),
@@ -184,6 +207,38 @@ const capabilityIcons = {
     </div>
   </section>
 
+  <section class="hero-7 btm" aria-labelledby="about-title">
+    <div class="container experiences about-me">
+      <div data-reveal="blur" class="hero-grid">
+        <div class="about-body">
+        <div class="about-heading">
+          <div class="body-regular"><span class="label-final">About</span></div>
+          <h2 id="about-title" class="h5-regular about-lead">A brand-to-product design studio for agencies and funded startups.</h2>
+        </div>
+        <div class="body-large">I'm Azzum Naeem, founder of azzum.studio. I work as a team's senior design function across brand systems, websites and product UI, and hand off files engineers can build from.</div>
+        <div class="body-large">For 7+ years I've worked inside agencies including 50,000feet, nmbl and 20nine, on work for brands such as Nespresso, Sony and ADT.</div>
+        <div class="body-large">I also partner directly with funded startups like Coverd, which went on to raise a $7.8M seed round.</div>
+        <div class="body-large">Everything I make lives in a design system of tokens and components your developers can keep building from. I'm based in New York City and work remotely with teams across the US.</div>
+        <div class="testimonial-author about-founder">
+          <img src="/images/headshot-azzum.png" alt="Azzum Naeem" width="48" height="48" loading="lazy" class="testimonial-headshot" />
+          <div class="testimonial-meta">
+            <div class="label-final">Azzum Naeem</div>
+            <div class="label-final testimonial-role">Founder &amp; design lead | New York City</div>
+          </div>
+        </div>
+        <div class="teams">
+          <div class="label-final tag-line">Teams I've worked with</div>
+          <ul class="teams-grid" role="list">
+            {teams.map((team) => (
+              <li class="teams-cell"><span class="label-final">{team}</span></li>
+            ))}
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="hero-7 btm abt">
     <div class="container experiences about-me">
       <div data-reveal="blur" class="hero-grid">
@@ -217,3 +272,55 @@ const capabilityIcons = {
     </div>
   </section>
 </Layout>
+
+<style>
+  .about-body {
+    display: flex;
+    flex-flow: column;
+    gap: 16px;
+    align-self: stretch;
+    text-align: left;
+  }
+  .about-heading {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+  .about-lead {
+    margin: 0;
+    max-width: 28ch;
+    text-wrap: balance;
+  }
+  .about-founder {
+    margin-top: 8px;
+  }
+  .teams {
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+    align-self: stretch;
+    margin-top: 16px;
+  }
+  .teams-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid rgba(244, 243, 238, .14);
+  }
+  .teams-grid .teams-cell {
+    display: block !important;
+    padding: 12px 12px 12px 0;
+    list-style: none !important;
+    border-bottom: 1px solid rgba(244, 243, 238, .14);
+  }
+  @media screen and (max-width: 767px) {
+    .teams-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>
