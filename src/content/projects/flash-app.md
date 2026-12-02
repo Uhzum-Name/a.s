@@ -1,6 +1,6 @@
 ---
-pageTitle: "Fläsh: AR Product Design | Azzum Naeem"
-metaDescription: "A browser-based AR app for Fläsh across mobile, tablet and trade-show kiosks in 36+ languages, whose design system became the base for a company-wide rebrand."
+pageTitle: "Fläsh: AR Web App Design | azzum.studio"
+metaDescription: "Fläsh case study: a browser-based AR app for mobile, tablet and kiosks in 36+ languages, whose design system became the base for a company-wide rebrand."
 label: "Fläsh"
 tagline: "Designing a Multi-Touchpoint AR Experience for a Global Dental Brand"
 services: |

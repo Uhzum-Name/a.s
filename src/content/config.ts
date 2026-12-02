@@ -9,6 +9,8 @@ const projects = defineCollection({
     metaDescription: z.string(),
     // og:image / twitter:image. Falls back to the site default in Layout.astro if omitted.
     ogImage: z.string().optional(),
+    // Keep this page out of search results (it stays reachable by link).
+    noindex: z.boolean().default(false),
 
     // Short client/project name shown as the small uppercase label in the
     // case study header (e.g. "orion", "Paymaster", "gardaworld").

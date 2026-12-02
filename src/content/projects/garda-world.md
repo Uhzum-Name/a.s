@@ -1,6 +1,6 @@
 ---
-pageTitle: "Gardaworld: Design System & Web Platform | Azzum Naeem"
-metaDescription: "GardaWorld needed one platform to unify its brand while letting sub-brands stand apart. A modular design system cut dev time and scaled with the business."
+pageTitle: "GardaWorld: Web Platform & Design System | azzum.studio"
+metaDescription: "GardaWorld case study: web platform, design system and brand architecture for a $4B global security company, serving clients, job seekers and investors."
 label: "gardaworld"
 tagline: "Web platform, design system, and brand architecture for a $4B global security company across 3 markets."
 services: |

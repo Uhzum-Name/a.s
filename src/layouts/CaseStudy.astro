@@ -11,7 +11,7 @@ const { Content } = await entry.render();
 const p = entry.data;
 ---
 
-<Layout title={p.pageTitle} description={p.metaDescription} ogImage={p.ogImage} bodyClass="body-2">
+<Layout title={p.pageTitle} description={p.metaDescription} ogImage={p.ogImage} bodyClass="body-2" ogType="article" noindex={p.noindex}>
   {
     /*
       Auto-built table of contents (see /js/site.js): it finds every

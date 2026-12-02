@@ -1,6 +1,6 @@
 ---
-pageTitle: "Paymaster: Fintech App Design | Azzum Naeem"
-metaDescription: "Paymaster is a fintech app that makes paying off credit card debt exciting and fun. Product design, behavioral UX, and AI-driven visuals case study."
+pageTitle: "Paymaster: Fintech App Product Design | azzum.studio"
+metaDescription: "Paymaster case study: end-to-end product design for a gamified fintech app that turns paying off credit card debt into a habit. It raised $7.8M in seed funding."
 label: "Paymaster"
 tagline: "End-to-end product design for a gamified fintech app that raised $7.8M in seed funding."
 services: |

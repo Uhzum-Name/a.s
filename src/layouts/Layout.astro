@@ -7,6 +7,8 @@ export interface Props {
   ogImage?: string;
   bodyClass?: string;
   isHome?: boolean;
+  ogType?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -20,10 +22,53 @@ const {
   ogImage = '/images/main-image.png',
   bodyClass = 'body-2',
   isHome = false,
+  ogType = 'website',
+  noindex = false,
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 const absoluteOgImage = new URL(ogImage, Astro.site);
+const siteUrl = new URL('/', Astro.site).href;
+
+// Structured data on the home page only: tells search engines the site's
+// name (azzum.studio) and who runs it. No address, on purpose.
+const homeJsonLd = isHome
+  ? JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          '@id': `${siteUrl}#website`,
+          url: siteUrl,
+          name: 'azzum.studio',
+          alternateName: ['AZZUM.STUDIO', 'Azzum Studio'],
+          publisher: { '@id': `${siteUrl}#studio` },
+        },
+        {
+          '@type': 'ProfessionalService',
+          '@id': `${siteUrl}#studio`,
+          name: 'azzum.studio',
+          url: siteUrl,
+          description,
+          image: absoluteOgImage.href,
+          email: 'hello@azzum.studio',
+          areaServed: 'Worldwide',
+          founder: { '@id': `${siteUrl}#azzum` },
+          knowsAbout: ['Brand identity', 'Design systems', 'Website design', 'Product UI design'],
+        },
+        {
+          '@type': 'Person',
+          '@id': `${siteUrl}#azzum`,
+          name: 'Azzum Naeem',
+          jobTitle: 'Founder & design lead',
+          url: siteUrl,
+          image: new URL('/images/headshot-azzum.png', Astro.site).href,
+          worksFor: { '@id': `${siteUrl}#studio` },
+          sameAs: ['https://www.linkedin.com/in/azzum-naeem-a23514175'],
+        },
+      ],
+    })
+  : null;
 ---
 
 <!DOCTYPE html>
@@ -33,17 +78,20 @@ const absoluteOgImage = new URL(ogImage, Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    <meta property="og:site_name" content="Azzum Naeem" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content="azzum.studio" />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={absoluteOgImage} />
-    <meta property="og:type" content="website" />
+    <meta property="og:image:alt" content={title} />
+    <meta property="og:type" content={ogType} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absoluteOgImage} />
     <meta name="theme-color" content="#000000" />
+    {homeJsonLd && <script type="application/ld+json" set:html={homeJsonLd} />}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link href={`/css/normalize.css?v=${assetVersion}`} rel="stylesheet" />

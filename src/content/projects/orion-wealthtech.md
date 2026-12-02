@@ -1,5 +1,6 @@
 ---
-pageTitle: "Orion: Wealthtech UX & Design System | Azzum Naeem"
+pageTitle: "Orion: Wealthtech UX & Design System | azzum.studio"
+noindex: true
 metaDescription: "Redesigned Orion Wealthtech's platform with clean UI and a flexible design system, clarifying complex financial technology for a broader audience."
 label: "orion"
 tagline: "Designing a Digital Platform for a Next-Gen Wealth Management Brand"
