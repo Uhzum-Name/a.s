@@ -218,12 +218,12 @@ const capabilityIcons = {
         <div class="body-large">I'm Azzum Naeem, founder of azzum.studio. I work as a team's senior design function across brand systems, websites and product UI, and hand off files engineers can build from.</div>
         <div class="body-large">For 7+ years I've worked inside agencies including 50,000feet, nmbl and 20nine, on work for brands such as Nespresso, Sony and ADT.</div>
         <div class="body-large">I also partner directly with funded startups like Coverd, which went on to raise a $7.8M seed round.</div>
-        <div class="body-large">Everything I make lives in a design system of tokens and components your developers can keep building from. I'm based in New York City and work remotely with teams across the US.</div>
+        <div class="body-large">Everything I make lives in a design system of tokens and components your developers can keep building from. I work with teams around the world.</div>
         <div class="testimonial-author about-founder">
           <img src="/images/headshot-azzum.png" alt="Azzum Naeem" width="48" height="48" loading="lazy" class="testimonial-headshot" />
           <div class="testimonial-meta">
             <div class="label-final">Azzum Naeem</div>
-            <div class="label-final testimonial-role">Founder &amp; design lead | New York City</div>
+            <div class="label-final testimonial-role">Founder &amp; design lead</div>
           </div>
         </div>
         <div class="teams">
@@ -278,7 +278,9 @@ const capabilityIcons = {
     display: flex;
     flex-flow: column;
     gap: 16px;
-    align-self: stretch;
+    align-self: center;
+    width: 100%;
+    max-width: 38rem;
     text-align: left;
   }
   .about-heading {
@@ -310,13 +312,12 @@ const capabilityIcons = {
     margin: 0;
     padding: 0 !important;
     list-style: none !important;
-    border-top: 1px solid rgba(244, 243, 238, .14);
+    row-gap: 4px;
   }
   .teams-grid .teams-cell {
     display: block !important;
-    padding: 12px 12px 12px 0;
+    padding: 8px 12px 8px 0;
     list-style: none !important;
-    border-bottom: 1px solid rgba(244, 243, 238, .14);
   }
   @media screen and (max-width: 767px) {
     .teams-grid {
