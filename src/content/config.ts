@@ -25,6 +25,13 @@ const projects = defineCollection({
     // grid and in the case study header (replaces `services` there when set).
     tags: z.array(z.string()).optional(),
 
+    // "At a glance" facts shown under the header (role, scope, platform,
+    // result...). Only facts already stated or confirmed by Oz -- never
+    // filler. Rendered as label/value rows; omitted when empty.
+    facts: z
+      .array(z.object({ label: z.string(), value: z.string() }))
+      .optional(),
+
     // Hero image at the top of the case study (the big image under the nav).
     heroImage: z.string(),
     heroImageAlt: z.string().default(''),

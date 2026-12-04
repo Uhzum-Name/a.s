@@ -9,14 +9,24 @@ tags:
   - "Fintech SaaS"
   - "Mobile Product UI"
   - "UX Architecture"
+facts:
+  - label: "Client"
+    value: "Fintech startup (name changed under NDA)"
+  - label: "Platform"
+    value: "iOS app, shipped to a TestFlight beta"
+  - label: "Scope"
+    value: "Research, product strategy, UX, UI system, developer handoff"
+  - label: "Result"
+    value: "Client raised a $7.8M seed round after the beta"
 heroImage: "/images/main-image.png"
 heroImageAlt: ""
 ogImage: "/images/main-image.png"
 overview: |
   <p class="h6-regular">Project Overview</p>
-  <p><em>*To respect client confidentiality and non-disclosure, certain features, names, and details have been modified and/or omitted from this case study.*</em></p>
-  <p>Paymaster is a fintech app designed for a new generation of users carrying the weight of credit card debt. The brief was to reimagine repayment not as a burden but as an engaging, rewarding habit. Working with a fintech startup client, we were tasked with designing the end-to-end user experience: conducting discovery research, defining the product strategy, mapping behavior loops, creating low-fidelity wireframes, designing a modular UI system, and delivering production-ready files to developers for a TestFlight beta release.</p>
-  <p>The result was an app that turned debt repayment into a motivational loop of small challenges, instant feedback, and tangible rewards.</p>
+  <p>Paymaster is a fintech app for people carrying credit card debt. The brief was to make repayment feel like an engaging, rewarding habit instead of a burden.</p>
+  <p>For a fintech startup client, we designed the end-to-end experience: discovery research, product strategy, behavior loops, low-fidelity wireframes, a modular UI system, and production-ready files for a TestFlight beta.</p>
+  <p>The result was an app that turns debt repayment into a loop of small challenges, instant feedback and tangible rewards.</p>
+  <p><em>Some features, names and details are changed or left out to respect client confidentiality.</em></p>
 overviewReveal: true
 nextProjectSlug: "flash-app"
 nextProjectLabel: "Fläsh"
@@ -79,7 +89,7 @@ homeMedia:
 <div data-reveal="blur" class="halfdiv">
 <div>
 <div data-reveal="fade" class="body-regular w-richtext">
-<p class="h6-regular">Defining the Core Loop</p>
+<p class="h6-regular">Key Decision: One Core Loop for the MVP</p>
 <p>At the heart of Paymaster is a simple but powerful behavior loop:</p>
 <p>‍</p>
 <p><strong>Payoff Debt → Reward → Motivation to Return</strong></p>

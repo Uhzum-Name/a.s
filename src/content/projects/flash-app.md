@@ -2,13 +2,22 @@
 pageTitle: "Fläsh: AR Web App Design | azzum.studio"
 metaDescription: "Fläsh case study: a browser-based AR app for mobile, tablet and kiosks in 36+ languages, whose design system became the base for a company-wide rebrand."
 label: "Fläsh"
-tagline: "Designing a Multi-Touchpoint AR Experience for a Global Dental Brand"
+tagline: "A browser-based AR app for web, clinic tablets and trade show kiosks in 36+ languages, whose design system became the base for Fläsh’s rebrand."
 services: |
   Multi-Platform Product Design · Scalable Design Systems · AR/AI Interaction Patterns
 tags:
   - "B2B Dental Tech"
   - "Web Application"
   - "Interactive Prototyping"
+facts:
+  - label: "Client"
+    value: "Fläsh, a global B2B teeth whitening supplier"
+  - label: "Platforms"
+    value: "Mobile and desktop web, clinic tablets, trade show kiosks"
+  - label: "Scope"
+    value: "UX strategy, two UI concepts, design system, developer handoff"
+  - label: "Result"
+    value: "The app’s design system became the base for Fläsh’s rebrand and new website"
 heroImage: "/images/home.png"
 ogImage: "/images/home.png"
 heroImageAlt: ""
@@ -55,7 +64,7 @@ homeMedia:
 <p class="body-regular"><em>To ensure a seamless and consistent experience across environments, I designed tailored interaction flows and interface systems for each of Fläsh’s three key touchpoints: mobile/desktop web, trade fair kiosks, and in-clinic tablets. Each version was optimized for its specific context, supporting touchless navigation, patient-guided consultations, and social-first sharing, while maintaining a unified design system and brand language.</em></p>
 </div><img data-reveal="blur" src="/images/concepts.png" loading="lazy" sizes="100vw" srcset="/images/concepts-p-500.png 500w, /images/concepts-p-800.png 800w, /images/concepts-p-1080.png 1080w, /images/concepts-p-1600.png 1600w, /images/concepts.png 1920w" alt="" class="image-3">
 <div class="halfdiv quote">
-<p class="body-regular"><strong>Aligning Product and Brand Direction</strong></p>
+<p class="body-regular"><strong>Key Decision: The Concept That Set the Rebrand</strong></p>
 <p class="body-regular"><em>As part of the engagement, the client asked for two distinct UI design concepts to evaluate. Both concepts were fully fleshed explorations of how the product’s interface could balance clarity for patients with a bold, modern identity. After review, the client selected the direction that best aligned with their long-term rebranding goals.<br>‍<br>This decision was strategic. The chosen UI concept was not just about designing an app. It became the foundation for Fläsh’s broader digital identity, influencing the redesign of their company website and setting the tone for a refreshed brand presence.</em></p>
 </div>
 <div data-poster-url="/videos/new-home-fixed-poster-00001.jpg" data-video-urls="/videos/new-home-fixed-transcode.mp4,/videos/new-home-fixed-transcode.webm" data-autoplay="true" data-loop="true" style="aspect-ratio: 1214 / 720" class="vid w-background-video w-background-video-atom"><video id="71147e99-e3d9-06ed-65cc-533a2cf7ef87-video" autoplay="" loop="" style="background-image:url(&quot;/videos/new-home-fixed-poster-00001.jpg&quot;)" muted="" playsinline="" data-object-fit="cover">

@@ -39,6 +39,16 @@ const p = entry.data;
             <a href={p.externalLink} target="_blank" rel="noopener" class="next-project-link">{p.externalLinkLabel}</a>
           </div>
         )}
+        {p.facts?.length && (
+          <dl class="case-facts">
+            {p.facts.map((f) => (
+              <div class="case-fact">
+                <dt class="label-final tag-line">{f.label}</dt>
+                <dd class="body-regular">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </div>
     </div>
     <div class="halftag-halfdiv">

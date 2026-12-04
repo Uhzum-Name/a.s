@@ -7743,3 +7743,33 @@ div.capabilities-icon {
     display: none;
   }
 }
+
+/* Case study "at a glance" facts under the header: label/value rows in a
+   two-column grid (one column on phones), so role, scope and result can be
+   read in a few seconds before the long-form story. */
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+  margin: 12px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+.case-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.case-fact dt,
+.case-fact dd {
+  margin: 0;
+}
+.case-fact dd {
+  font-size: .9375rem;
+  line-height: 1.4;
+}
+@media screen and (max-width: 479px) {
+  .case-facts {
+    grid-template-columns: 1fr;
+  }
+}

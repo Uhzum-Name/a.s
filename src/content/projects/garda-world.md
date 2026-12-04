@@ -9,12 +9,22 @@ tags:
   - "Enterprise B2B"
   - "Marketing Platform"
   - "Design Systems"
+facts:
+  - label: "Client"
+    value: "GardaWorld, through the agency 50,000feet"
+  - label: "Audiences"
+    value: "Clients, job seekers and investors"
+  - label: "Scope"
+    value: "Information architecture, design system, multi-brand web platform"
+  - label: "Result"
+    value: "The design system was also sold to GardaWorld as a reusable toolset"
 heroImage: "/images/Frame-23s6.png"
 ogImage: "/images/Frame-23s6.png"
 heroImageAlt: ""
 overview: |
   <p class="h6-regular">Project Overview</p>
-  GardaWorld, a global security provider operating across North America, Europe, and Africa, needed a digital presence that reflected its growing scale and complexity. With sub-brands like Sesami and TalentWorld evolving independently, the challenge was to present a unified corporate identity while supporting each brand's unique role. The platform had to serve distinct audiences (clients, job seekers, and investors) across multiple regions and languages. As part of a broader brand refresh and digital expansion, the redesign aimed to modernize GardaWorld's presence and establish a scalable design system that could support future growth and streamline development across the organization.
+  <p>GardaWorld is a global security provider whose sub-brands, like Sesami and TalentWorld, had grown up independently. It needed one corporate presence that still let each brand play its own role, for clients, job seekers and investors across regions and languages.</p>
+  <p>As part of a broader brand refresh, the redesign set out to modernize GardaWorld’s site and build a design system that could scale with the business and speed up development.</p>
 overviewReveal: false
 nextProjectSlug: "paymaster"
 nextProjectLabel: "Paymaster"
@@ -48,7 +58,7 @@ homeMedia:
 <div class="halfdiv">
 <div>
 <div data-reveal="fade" class="body-regular w-richtext">
-<p class="h6-regular">Transforming Visual Consistency into Scalable Product Value</p>
+<p class="h6-regular">Key Decision: Making the Case for a Design System</p>
 <p>Initially, GardaWorld didn’t see the need for a design system, but as platform complexity grew, I helped 50,000feet, my client, frame it as a strategic investment. With multiple sub-brands, regions, and content types, UI consistency became a delivery risk. I led the creation of a modular, scalable system tailored to their tech stack, supporting multilingual layouts, accessibility, and responsive behavior. Beyond improving design and developer efficiency, the system aligned teams and ultimately became a business decision, saving time, reducing cost, and setting a foundation for future growth.</p>
 </div>
 </div>
